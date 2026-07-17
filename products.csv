@@ -1,0 +1,51 @@
+product_id,product_name,category,supplier_id,cost_price,selling_price,weight_kg
+P001,Wireless Mouse,Electronics,S009,2819,3383,3.82
+P002,Keyboard,Electronics,S018,771,1142,1.49
+P003,Laptop,Electronics,S003,1928,2244,3.44
+P004,Monitor,Electronics,S018,2269,3224,3.14
+P005,Headphones,Electronics,S014,2861,4193,3.46
+P006,Webcam,Electronics,S001,2613,3332,11.43
+P007,USB Drive,Electronics,S011,853,1248,4.31
+P008,Power Bank,Electronics,S011,1081,1708,1.71
+P009,Notebook,Office Supplies,S012,1756,2095,9.14
+P010,Pen,Office Supplies,S015,3505,4099,8.14
+P011,Stapler,Office Supplies,S018,3977,5250,4.54
+P012,Desk Organizer,Office Supplies,S012,2774,3962,8.74
+P013,Calculator,Office Supplies,S008,3085,3644,11.64
+P014,Marker,Office Supplies,S004,526,807,5.83
+P015,Printer Paper,Office Supplies,S012,2057,2953,2.61
+P016,File Folder,Office Supplies,S009,1655,2059,10.59
+P017,Office Chair,Furniture,S020,2999,4323,9.6
+P018,Study Table,Furniture,S006,2387,3528,7.04
+P019,Bookshelf,Furniture,S018,1305,2081,3.45
+P020,Cabinet,Furniture,S002,1528,2336,3.59
+P021,Standing Desk,Furniture,S013,331,500,4.16
+P022,Drawer Unit,Furniture,S019,1064,1660,13.17
+P023,Electric Kettle,Home Appliances,S016,1488,1853,6.06
+P024,Mixer Grinder,Home Appliances,S005,3945,5677,4.12
+P025,Microwave,Home Appliances,S018,1210,1797,4.09
+P026,Air Purifier,Home Appliances,S019,2594,3483,6.11
+P027,Vacuum Cleaner,Home Appliances,S005,1098,1755,7.74
+P028,Ceiling Fan,Home Appliances,S004,572,852,2.46
+P029,Phone Case,Accessories,S014,855,1288,9.03
+P030,Backpack,Accessories,S015,1776,2347,8.03
+P031,Laptop Sleeve,Accessories,S001,2466,3791,10.27
+P032,Bluetooth Speaker,Accessories,S018,669,974,11.31
+P033,Smart Watch,Accessories,S004,3348,4815,4.54
+P034,Tripod,Accessories,S009,847,1146,14.58
+P035,Product 35,Office Supplies,S017,3320,5181,13.08
+P036,Product 36,Accessories,S020,1422,1762,5.73
+P037,Product 37,Accessories,S017,861,1346,9.06
+P038,Product 38,Electronics,S004,2201,3451,13.21
+P039,Product 39,Furniture,S008,3606,4240,13.19
+P040,Product 40,Electronics,S016,522,791,14.67
+P041,Product 41,Office Supplies,S005,2381,3445,14.21
+P042,Product 42,Furniture,S017,876,1351,6.46
+P043,Product 43,Accessories,S007,1067,1569,6.11
+P044,Product 44,Furniture,S015,2951,4588,6.88
+P045,Product 45,Office Supplies,S003,1215,1582,8.91
+P046,Product 46,Accessories,S008,1142,1316,10.68
+P047,Product 47,Office Supplies,S003,441,686,12.92
+P048,Product 48,Accessories,S008,490,624,7.38
+P049,Product 49,Office Supplies,S019,2408,3393,3.8
+P050,Product 50,Home Appliances,S007,2137,2548,9.95
